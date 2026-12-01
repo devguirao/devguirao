@@ -27,7 +27,7 @@ Transformo planilhas manuais em **automações agendadas**, consultas de banco e
 - 🗄️ Trabalho com **SQL Server** e data warehouse
 - 🤖 Desenvolvo robôs **RPA** para ERPs e sistemas legados
 - 📊 Crio dashboards locais e relatórios em Excel automatizados
-- 🌱 Estudando agora: **Next.js, TypeScript e Supabase**
+- 🌱 Estudando agora: **Automações com IAs, IAs em geral**
 
 ---
 
