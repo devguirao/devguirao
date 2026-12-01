@@ -65,16 +65,16 @@ Transformo planilhas manuais em **automações agendadas**, consultas de banco e
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devguirao&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&locale=pt-br" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devguirao&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="linguagens" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devguirao&theme=github_dark" alt="perfil" width="100%" />
+</p>
+
+<p align="center">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=devguirao&theme=github_dark" alt="stats" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devguirao&theme=github_dark" alt="linguagens" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=devguirao&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devguirao&theme=github-compact&hide_border=true&area=true" alt="atividade" width="100%" />
 </p>
 
 ---
